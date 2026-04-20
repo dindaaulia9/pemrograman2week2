@@ -1,12 +1,10 @@
-package base;
+package Base;
 
 public class Kasir {
-
-    void cekProduk(Produk p){
-        System.out.println(p.stok);
-        // System.out.println(p.nama);
-        System.out.println(p.kategori);
-        System.out.println(p.harga);
-
-    }     
+    void cekProduk(Produk produk) {
+        System.out.println(produk.stok);
+        System.out.println(produk.harga);
+        System.out.println(produk.kategori);
+        //System.out.println(produk.nama);
+    }
 }

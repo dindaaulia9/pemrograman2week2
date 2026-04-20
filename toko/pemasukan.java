@@ -1,23 +1,22 @@
-package toko;
+package Toko;
 
-import base.Produk; // import class Produk dari package elektronik
+import Base.Produk;
 
-//package: elektronik (berbeda) - subclass dari Produk
 class Pemasukan extends Produk {
-   //Produk deve essere definito nella stesso package o importanto
-   private double totalPemasukan;
-   
-    public Pemasukan(String nama, double harga, int stok, String kategori) {
-    super(nama, harga, stok, kategori);
-    this.totalPemasukan = 0;
+    private double totalPemasukan;
+
+    public Pemasukan(String nama, double harga, int stok, String kategori){
+        super(nama, kategori, harga, stok);
+        this.totalPemasukan = 0;
     }
 
-    void tambahPemasukan(int jumlah) {
+    void tambahPemasukan(int jumlah){
         if (jumlah <= stok){
             totalPemasukan += jumlah * harga;
-            stok -= jumlah; // public - boleh
-        } else{
+            stok -= jumlah;
+        } else {
             System.out.println("Stok tidak cukup!");
         }
     }
+    
 }

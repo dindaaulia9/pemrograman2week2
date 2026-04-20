@@ -1,20 +1,15 @@
-//package: berbeda,bukan subclass - class Main
+import Base.Produk;
 
-import base.Produk; // import class produk dari package elektronik 
-
-public class main {
-    
+public class Main {
     public static void main(String[] args) {
-        Produk p = new Produk("Indomie Goreng", 350, 100, "Makanan");
-
-        System.out.println(p.stok); // public - boleh
-        // System.out.println(p.harga); // ERROR - protected, bukan subclass
-        // System.out.println(p.kategori); // ERROR -default, beda package
-        // System.out.println(p.nama); //ERROR - private
-
-        p.tampilInfo(); // public method - boleh
-
-    }
-
+        Produk produk = new Produk("Mie Sedap", "Makanan", 3500, 100);
         
+        System.out.println(produk.stok);
+        //System.out.println(produk.nama);
+        //System.out.println(produk.harga);
+        //System.out.println(produk.kategori);
+
+        produk.tampilkanInfo();
+    }
+    
 }
