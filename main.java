@@ -2,7 +2,7 @@
 
 import base.Produk; // import class produk dari package elektronik 
 
-public class Main {
+public class main {
     
     public static void main(String[] args) {
         Produk p = new Produk("Indomie Goreng", 350, 100, "Makanan");
